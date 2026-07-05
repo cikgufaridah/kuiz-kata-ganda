@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jelajah Bahasa SRBM - Misi Kata Ganda</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <div id="startBox" class="card">
+
+        <h1>🌈 Jelajah Bahasa SRBM</h1>
+
+        <h2>Misi Kata Ganda</h2>
+
+        <input
+            type="text"
+            id="studentName"
+            placeholder="Taip nama murid">
+
+        <select id="studentClass">
+            <option value="">Pilih kelas</option>
+            <option>Tahun 3</option>
+            <option>Tahun 4</option>
+            <option>Tahun 5</option>
+            <option>Tahun 6</option>
+        </select>
+
+        <button onclick="startQuiz()">
+            🚀 Mula Kuiz
+        </button>
+
+    </div>
+
+
+
+
+
+    <div id="quizBox" class="card hidden">
+
+        <div class="top">
+
+            <div id="progressText">
+                Soalan 1 / 50
+            </div>
+
+            <div id="scoreText">
+                ⭐ Markah : 0
+            </div>
+
+        </div>
+
+        <div class="bar">
+
+            <div id="progressBar"></div>
+
+        </div>
+
+        <h2 id="questionText"></h2>
+
+        <input
+            id="answerInput"
+            type="text"
+            placeholder="Taip jawapan di sini">
+
+        <button onclick="checkAnswer()">
+            ✅ Semak
+        </button>
+
+        <p id="feedback"></p>
+
+    </div>
+
+
+
+
+
+    <div id="resultBox" class="card hidden">
+
+        <h1>
+            🎉 Tahniah!
+        </h1>
+
+        <h2 id="finalName"></h2>
+
+        <div id="finalScore"></div>
+
+        <p id="finalPercent"></p>
+
+        <button onclick="location.reload()">
+            🔄 Jawab Semula
+        </button>
+
+    </div>
+
+</div>
+
+<script src="questions.js"></script>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Guru - Kuiz Kata Ganda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <main class="app">
+    <section class="card">
+
+      <h1>📊 Panel Guru</h1>
+      <h2>Keputusan Kuiz Kata Ganda</h2>
+
+      <div class="top">
+        <div>👥 Murid: <span id="totalMurid">0</span></div>
+        <div>📈 Purata: <span id="purataMarkah">0%</span></div>
+        <div>🏆 Tertinggi: <span id="markahTertinggi">0</span></div>
+      </div>
+
+      <input
+        id="searchInput"
+        type="text"
+        placeholder="Cari nama atau kelas"
+        oninput="searchResult()">
+
+      <button onclick="downloadCSV()">📥 Muat Turun Excel</button>
+      <button onclick="clearResults()">🗑️ Padam Rekod</button>
+
+      <div id="resultList"></div>
+
+      <a href="index.html">⬅️ Kembali ke Kuiz</a>
+
+    </section>
+  </main>
+
+  <script type="module" src="guru.js"></script>
+
+</body>
+</html>
